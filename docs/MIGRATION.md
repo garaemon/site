@@ -144,7 +144,7 @@ Each phase is independently shippable; the site stays deployable throughout.
 
 - `Base.astro`, `Post.astro` layouts; `Header`, `Footer`, `PostList` components.
 - Stub pages and an RSS feed.
-- `global.css` based on bearblog.dev: Verdana stack with CJK fallback, 1em base, 800px max width, 1.5/1.6 line height, dashed `<hr>`, monospace `<time>`, soft beige background (`#faf6ee`), monochrome links.
+- `global.css` based on bearblog.dev: Verdana stack with CJK fallback, 1em base, 800px max width, 1.5/1.6 line height, dashed `<hr>`, monospace `<time>`, neutral off-white background (`#fafafa`), monochrome links.
 - Seed 2-3 fixture posts to exercise plain prose, code blocks, and inline images. (Removed once real content landed.)
 - Verify all routes render.
 

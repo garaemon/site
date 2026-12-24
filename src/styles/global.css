@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #faf6ee;
+  --color-paper: #fafafa;
   --color-heading: #222;
   --color-text: #444;
   --color-muted: #777;
   --color-accent: #111;
   --color-code-surface: rgba(0, 0, 0, 0.06);
   --color-code-ink: #222;
-  --color-line: #d8d2c4;
+  --color-line: #ddd;
 
   --font-main: Verdana, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
