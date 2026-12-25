@@ -61,7 +61,7 @@ site/
   EN-only posts have no bare `/posts/<slug>` URL.
 - **URLs.** `trailingSlash: 'never'`. Old Hatena URLs are preserved via
   301s in `public/_redirects`.
-- **Theme.** Light only, system font with CJK fallback, monochrome,
+- **Theme.** Light only, system font with CJK fallback, Solarized Light,
   bearblog-inspired. No JS shipped to the client.
 
 ## Common commands

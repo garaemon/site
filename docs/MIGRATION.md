@@ -6,7 +6,7 @@
 
 - Own content and URLs; write posts in Markdown.
 - Add a portfolio (`/about`) alongside the blog.
-- Keep the visual style bearblog-minimal: no JS, system font, monochrome.
+- Keep the visual style bearblog-minimal: no JS, system font, Solarized Light colors.
 - Deploy to Cloudflare Pages on the existing `blog.garaemon.com` domain.
 
 Migration is implemented top-down: shell first, then content import, then redirects/RSS/polish.
@@ -49,7 +49,7 @@ Notes:
 | Images | Downloaded into the repo under `public/images/posts/<slug>/` |
 | Portfolio | Single English `/about` Markdown page (bio, projects, links). |
 | Comments | None |
-| Theme | Light only, system font (Verdana w/ CJK fallback), monochrome, bearblog-style CSS |
+| Theme | Light only, system font (Verdana w/ CJK fallback), Solarized Light palette, bearblog-style CSS |
 | RSS | `@astrojs/rss`; one feed at `/rss.xml` containing both JA and EN articles. |
 | Sitemap | `@astrojs/sitemap` |
 | Tags | `/tags` (cloud) + `/tags/<tag>` (one tree shared by JA + EN articles). |
@@ -144,7 +144,7 @@ Each phase is independently shippable; the site stays deployable throughout.
 
 - `Base.astro`, `Post.astro` layouts; `Header`, `Footer`, `PostList` components.
 - Stub pages and an RSS feed.
-- `global.css` based on bearblog.dev: Verdana stack with CJK fallback, 1em base, 800px max width, 1.5/1.6 line height, dashed `<hr>`, monospace `<time>`, soft beige background (`#faf6ee`), monochrome links.
+- `global.css` based on bearblog.dev: Verdana stack with CJK fallback, 1em base, 800px max width, 1.5/1.6 line height, dashed `<hr>`, monospace `<time>`, Solarized Light palette (`#fdf6e3` background, blue links).
 - Seed 2-3 fixture posts to exercise plain prose, code blocks, and inline images. (Removed once real content landed.)
 - Verify all routes render.
 
@@ -246,5 +246,5 @@ Each phase is independently shippable; the site stays deployable throughout.
 ## Open Items
 
 - Slug for migrated posts is currently date-based (`YYYY-MM-DD-HHMMSS`). Renaming individual posts to nicer slugs is a manual, optional cleanup.
-- Whether to retain Shiki default highlighting or strip it — current default is `github-light` via the Astro Markdown integration.
+- Whether to retain Shiki default highlighting or strip it — current theme is `solarized-light` via the Astro Markdown integration.
 - iframe-heavy embeds from Hatena (Spotify / SoundCloud / YouTube) are preserved as-is; may want to lazy-load or replace with simpler links later.
