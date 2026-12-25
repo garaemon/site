@@ -1,5 +1,5 @@
 // Astro build config: static output, no trailing slashes, sitemap integration,
-// Tailwind via Vite, and Shiki configured for the github-light theme.
+// Tailwind via Vite, and Shiki configured for the solarized-light theme.
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
@@ -11,7 +11,7 @@ export default defineConfig({
   integrations: [sitemap()],
   markdown: {
     shikiConfig: {
-      theme: 'github-light',
+      theme: 'solarized-light',
       wrap: true,
     },
   },

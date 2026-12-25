@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #fafafa;
-  --color-heading: #222;
-  --color-text: #444;
-  --color-muted: #777;
-  --color-accent: #111;
-  --color-code-surface: rgba(0, 0, 0, 0.06);
-  --color-code-ink: #222;
-  --color-line: #ddd;
+  --color-paper: #fdf6e3;
+  --color-heading: #073642;
+  --color-text: #586e75;
+  --color-muted: #657b83;
+  --color-accent: #1f73ae;
+  --color-code-surface: #eee8d5;
+  --color-code-ink: #586e75;
+  --color-line: #d3cbb7;
 
   --font-main: Verdana, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -107,6 +107,16 @@
     margin: 1em 0;
     overflow-x: auto;
     font-size: 0.9em;
+  }
+  /* Shiki inlines its colors, so !important is required. Its solarized-light
+     background equals the page background, which would hide the block. */
+  pre.astro-code {
+    background-color: var(--color-code-surface) !important;
+    color: var(--color-code-ink) !important;
+  }
+  /* Solarized's comment color is too faint on the code surface. */
+  pre.astro-code span[style*="#93A1A1"] {
+    color: var(--color-muted) !important;
   }
   pre code {
     background-color: transparent;
